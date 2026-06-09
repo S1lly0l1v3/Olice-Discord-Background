@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Barrio&display=swap');
+
+/* =========================
+   CUSTOM DISCORD BACKGROUND
+   ========================= */
+
+:root {
+    --background-image: url("https://raw.githubusercontent.com/S1lly0l1v3/Olice-Discord-Background/main/Olice.jpeg");
+    --panel-bg: rgba(15, 15, 15, 0.55);
+    --panel-blur: 12px;
+    --text-color: #ffffff;
+}
+
+/* Barrio font */
+* {
+    font-family: "Barrio", cursive !important;
+}
+
+/* Background image */
+body,
+.appMount__51fd7 {
+    background: transparent !important;
+}
+
+.appMount__51fd7::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: var(--background-image);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -2;
+}
+
+/* Dark overlay for readability */
+.appMount__51fd7::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    z-index: -1;
+}
+
+/* Main Discord panels */
+[class*="sidebar"],
+[class*="content"],
+[class*="chat"],
+[class*="container"],
+[class*="membersWrap"],
+[class*="title"],
+[class*="panels"],
+[class*="channelTextArea"] {
+    background: var(--panel-bg) !important;
+    backdrop-filter: blur(var(--panel-blur));
+    -webkit-backdrop-filter: blur(var(--panel-blur));
+}
+
+/* Message area */
+[class*="message"] {
+    background: transparent !important;
+}
+
+/* Text color */
+[class*="markup"],
+[class*="username"],
+[class*="name"],
+[class*="title"] {
+    color: var(--text-color) !important;
+}
+
+/* Rounded corners */
+[class*="sidebar"],
+[class*="chat"],
+[class*="membersWrap"] {
+    border-radius: 12px;
+}
+
+/* Scrollbars */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,0.3);
+    border-radius: 999px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
